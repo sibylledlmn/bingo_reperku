@@ -1,0 +1,145 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.login-card {
+  background: var(--rpk-surface);
+  border: 1px solid var(--rpk-border);
+  padding: 48px 40px;
+  border-radius: 4px;
+  text-align: center;
+  max-width: 420px;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.login-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--rpk-green), var(--rpk-cyan), transparent);
+}
+
+.login-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--rpk-border), transparent);
+}
+
+.login-logo {
+  margin-bottom: 8px;
+}
+
+.login-logo span {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 52px;
+  letter-spacing: 0.1em;
+  color: var(--rpk-green);
+  text-shadow: var(--rpk-glow-green);
+  line-height: 1;
+}
+
+.login-subtitle {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--rpk-text-muted);
+  margin-bottom: 40px;
+}
+
+.login-card h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  color: var(--rpk-green);
+  margin-bottom: 8px;
+  font-size: 36px;
+  letter-spacing: 0.08em;
+}
+
+.login-card p {
+  color: var(--rpk-text-muted);
+  margin-bottom: 32px;
+  font-size: 14px;
+  letter-spacing: 0.03em;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.login-card select {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 15px;
+  background: var(--rpk-surface2);
+  border: 1px solid var(--rpk-border);
+  border-radius: 3px;
+  color: var(--rpk-text);
+  letter-spacing: 0.03em;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%2300ff88' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 36px;
+  cursor: pointer;
+}
+
+.login-card select:focus {
+  border-color: var(--rpk-green);
+  box-shadow: 0 0 0 2px rgba(0, 255, 136, 0.12);
+  outline: none;
+}
+
+.login-card input[type="password"] {
+  width: 100%;
+  padding: 14px 16px;
+  background: var(--rpk-surface2);
+  border: 1px solid var(--rpk-border);
+  border-radius: 3px;
+  color: var(--rpk-text);
+  font-size: 15px;
+  letter-spacing: 0.1em;
+}
+
+.btn-login {
+  background: var(--rpk-green);
+  color: var(--rpk-black);
+  padding: 15px;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 3px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-top: 8px;
+  width: 100%;
+}
+
+.btn-login:hover {
+  background: var(--rpk-cyan);
+  box-shadow: var(--rpk-glow-green);
+  transform: translateY(-2px);
+}
+
+.login-festival-info {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--rpk-border);
+  font-size: 12px;
+  color: var(--rpk-text-muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}

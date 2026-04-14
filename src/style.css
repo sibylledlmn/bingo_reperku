@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --rpk-black: #050505;
+  --rpk-dark: #0a0a0a;
+  --rpk-surface: #111111;
+  --rpk-surface2: #1a1a1a;
+  --rpk-border: #2a2a2a;
+  --rpk-green: #00ff88;
+  --rpk-green-dim: #00cc6a;
+  --rpk-cyan: #00e5ff;
+  --rpk-red: #ff1744;
+  --rpk-gold: #ffd700;
+  --rpk-text: #e8e8e8;
+  --rpk-text-muted: #555;
+  --rpk-glow-green: 0 0 20px rgba(0, 255, 136, 0.4);
+  --rpk-glow-cyan: 0 0 20px rgba(0, 229, 255, 0.4);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background-color: var(--rpk-black);
+  background-image:
+    radial-gradient(ellipse at 20% 50%, rgba(0, 255, 136, 0.03) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 20%, rgba(0, 229, 255, 0.03) 0%, transparent 60%);
+  min-height: 100vh;
+  padding: 20px;
+  color: var(--rpk-text);
+}
+
+#app {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 3px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+input, select {
+  padding: 12px;
+  border-radius: 3px;
+  border: 1px solid var(--rpk-border);
+  background: var(--rpk-surface2);
+  color: var(--rpk-text);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 15px;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: var(--rpk-green);
+  box-shadow: 0 0 0 2px rgba(0, 255, 136, 0.12);
+}
+
+select option {
+  background: var(--rpk-surface2);
+  color: var(--rpk-text);
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--rpk-dark); }
+::-webkit-scrollbar-thumb { background: var(--rpk-border); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: var(--rpk-green); }

@@ -1,0 +1,148 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+}
+
+.modal-content {
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 14px;
+  padding: 24px;
+  width: 100%;
+  max-width: 440px;
+  box-shadow: 0 0 40px rgba(0, 255, 136, 0.1);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.modal-diff {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  color: #555;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+}
+.modal-close:hover { color: #aaa; }
+
+.modal-title {
+  color: #eee;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.modal-info {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 18px;
+  line-height: 1.5;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.modal-info strong { color: #00ff88; }
+
+/* Photo */
+.photo-section { margin-bottom: 18px; }
+
+.photo-label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  cursor: pointer;
+  color: #aaa;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.photo-btn {
+  display: inline-block;
+  padding: 10px 16px;
+  background: #1a1a1a;
+  border: 1px dashed #444;
+  border-radius: 8px;
+  color: #888;
+  text-align: center;
+  transition: border-color 0.2s;
+}
+.photo-btn:hover { border-color: #00ff88; color: #00ff88; }
+
+.photo-preview {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-top: 10px;
+  border: 1px solid #333;
+}
+
+.no-photo-section {
+  background: #1a1a1a;
+  border-radius: 8px;
+  padding: 14px;
+  margin-bottom: 18px;
+}
+
+.no-photo-section p {
+  color: #888;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Boutons */
+.modal-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.modal-buttons button {
+  flex: 1;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  font-family: 'Space Grotesk', sans-serif;
+  transition: opacity 0.2s;
+}
+
+.btn-cancel {
+  background: #1a1a1a;
+  color: #666;
+  border: 1px solid #333 !important;
+}
+.btn-cancel:hover { color: #aaa; }
+
+.btn-submit {
+  background: linear-gradient(135deg, #00ff88, #00aaff);
+  color: #000;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+.btn-submit:hover:not(:disabled) { opacity: 0.9; }
+.btn-submit:disabled { opacity: 0.35; cursor: not-allowed; }

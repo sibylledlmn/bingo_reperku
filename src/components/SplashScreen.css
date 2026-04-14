@@ -1,0 +1,103 @@
+.splash {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: opacity 0.5s ease;
+}
+
+.splash-fadeout {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.splash-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 80%;
+  max-width: 340px;
+}
+
+/* Titre principal */
+.splash-title {
+  font-family: 'Bebas Neue', 'Impact', sans-serif;
+  font-size: clamp(52px, 16vw, 80px);
+  line-height: 0.9;
+  text-align: center;
+  color: #00ff88;
+  letter-spacing: 4px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  text-shadow:
+    0 0 20px #00ff88,
+    0 0 60px #00ff8866;
+}
+
+.splash-title.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Sous-titre */
+.splash-sub {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 13px;
+  letter-spacing: 6px;
+  color: #00ccff;
+  text-transform: uppercase;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.splash-sub.visible {
+  opacity: 0.8;
+}
+
+/* Barre de progression */
+.splash-bar-container {
+  position: relative;
+  width: 100%;
+  height: 3px;
+  background: #1a1a1a;
+  border-radius: 2px;
+  margin-top: 32px;
+  overflow: visible;
+}
+
+.splash-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #00ff88, #00ccff);
+  border-radius: 2px;
+  transition: width 0.06s linear;
+  box-shadow: 0 0 8px #00ff88;
+}
+
+.splash-bar-glow {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 12px;
+  height: 12px;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow:
+    0 0 6px #fff,
+    0 0 20px #00ff88,
+    0 0 40px #00ff88;
+  transition: left 0.06s linear;
+}
+
+/* Pourcentage */
+.splash-percent {
+  font-family: 'Space Grotesk', monospace;
+  font-size: 12px;
+  color: #555;
+  letter-spacing: 2px;
+  align-self: flex-end;
+}

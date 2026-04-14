@@ -1,0 +1,35 @@
+/* Réutilise les styles de ValidationModal — juste les spécificités sosie */
+
+.lookalike-name-section {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lookalike-name-label {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #aaa;
+}
+
+.lookalike-name-input {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 11px 14px;
+  color: #eee;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.lookalike-name-input:focus {
+  border-color: #ff664460;
+}
+
+.lookalike-name-input::placeholder {
+  color: #444;
+}
